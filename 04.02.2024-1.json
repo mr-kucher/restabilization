@@ -1,0 +1,25 @@
+{
+    "name": "Jill Sawyer",
+    "age": 89,
+    "address": {
+        "street": "Mark Corner",
+        "city": "Oliverville",
+        "state": "West Virginia",
+        "zip": "06330"
+    },
+    "contact": {
+        "phone": "(714)713-4479x10409",
+        "servicePhone": "800025055"
+    },
+    "birthday": "1936-05-10",
+    "ip": "113.232.136.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment behind which song score radio management research. They social sit person administration.",
+        "bio": "Leave big blue realize. Little way serious around media little.\nSituation social several ask long. Public bill hear officer culture quite."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
