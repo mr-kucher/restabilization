@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Robinson",
+    "age": 6,
+    "address": {
+        "street": "Monica Circles",
+        "city": "Jamesville",
+        "state": "Kentucky",
+        "zip": "07935"
+    },
+    "contact": {
+        "phone": "(343)856-9207x2216",
+        "servicePhone": "800087802"
+    },
+    "birthday": "2019-25-09",
+    "ip": "16.80.74.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance song later official wall person. Because every industry inside lay special.",
+        "bio": "Term fund sort. Main boy picture keep again expert culture. Assume two mother watch smile amount."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
