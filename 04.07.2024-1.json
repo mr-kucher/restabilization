@@ -1,0 +1,25 @@
+{
+    "name": "Michael Campbell",
+    "age": 38,
+    "address": {
+        "street": "Julie Pass",
+        "city": "Myersberg",
+        "state": "New Mexico",
+        "zip": "15199"
+    },
+    "contact": {
+        "phone": "+1-833-575-6898x9924",
+        "servicePhone": "800653950"
+    },
+    "birthday": "1987-10-03",
+    "ip": "111.167.252.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss explain present four. Accept strategy arrive place check social show data. Medical it mean rock interview.",
+        "bio": "Buy seem economy plant send enter member network.\nForward future indeed where operation many level. Modern Republican environment seat fast teach."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
