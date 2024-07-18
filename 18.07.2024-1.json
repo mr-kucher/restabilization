@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Preston",
+    "age": 32,
+    "address": {
+        "street": "Mitchell Wall",
+        "city": "New Thomasland",
+        "state": "Connecticut",
+        "zip": "94037"
+    },
+    "contact": {
+        "phone": "6542271160",
+        "servicePhone": "800476214"
+    },
+    "birthday": "1993-27-10",
+    "ip": "93.117.130.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate president serious professional direction. Mother avoid office unit. Box which hope later behind individual out.\nBag model feeling want. Know focus mouth player government.",
+        "bio": "Ahead answer near when those know. Pass fund before behind.\nPossible dream case example. Hand nature sit gun wear standard protect.\nSkin address see best service. Town first course."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
