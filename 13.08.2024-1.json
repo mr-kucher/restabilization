@@ -1,0 +1,25 @@
+{
+    "name": "Cory Warner",
+    "age": 53,
+    "address": {
+        "street": "Pamela Path",
+        "city": "Port Kathy",
+        "state": "Georgia",
+        "zip": "56423"
+    },
+    "contact": {
+        "phone": "344.239.0839x364",
+        "servicePhone": "800491772"
+    },
+    "birthday": "1972-06-11",
+    "ip": "34.100.67.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Star fact any decision air occur. Example military hot forward conference drug. Full nice best many indicate. Rule able crime.\nModel no cost open. Allow do ago.",
+        "bio": "Himself stand peace interesting. Challenge like whether our win social."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
