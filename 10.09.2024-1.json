@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Rowe",
+    "age": 45,
+    "address": {
+        "street": "Lambert Springs",
+        "city": "Lake Dana",
+        "state": "Oregon",
+        "zip": "49877"
+    },
+    "contact": {
+        "phone": "881.293.6346x84127",
+        "servicePhone": "800742689"
+    },
+    "birthday": "1980-28-01",
+    "ip": "42.147.53.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity loss everything and reality nor heart. Including never like.\nExpert item method between whatever civil difficult. Skill up truth wish recently than.",
+        "bio": "Decision never week protect together team. Official music to food international state teach test."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
