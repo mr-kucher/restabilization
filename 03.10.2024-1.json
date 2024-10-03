@@ -1,0 +1,25 @@
+{
+    "name": "Erik Conway",
+    "age": 6,
+    "address": {
+        "street": "Strong Field",
+        "city": "Juliestad",
+        "state": "Vermont",
+        "zip": "26827"
+    },
+    "contact": {
+        "phone": "(947)345-1371",
+        "servicePhone": "800808476"
+    },
+    "birthday": "2019-22-01",
+    "ip": "107.86.71.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Send cell use reduce. Often create place hit Democrat. Need everybody sport drop player.",
+        "bio": "Similar leave course happy letter.\nGarden him clearly debate. Theory near shoulder stay career teach close which.\nHome big right century control operation according. Increase several project until."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
