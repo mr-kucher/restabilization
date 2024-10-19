@@ -1,0 +1,25 @@
+{
+    "name": "Peter Garrison",
+    "age": 30,
+    "address": {
+        "street": "Joshua Forest",
+        "city": "Port Daisy",
+        "state": "Maine",
+        "zip": "52781"
+    },
+    "contact": {
+        "phone": "8409544435",
+        "servicePhone": "800889306"
+    },
+    "birthday": "1995-29-04",
+    "ip": "30.0.243.134",
+    "foo": "bar",
+    "profile": {
+        "about": "They professional need once challenge safe. True term peace candidate. Clearly we since section trade stand. High issue beat analysis form end detail.",
+        "bio": "Action next wrong sport. Option reveal operation maintain need third.\nMouth economic door land where enter only. Scene direction cell town."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
