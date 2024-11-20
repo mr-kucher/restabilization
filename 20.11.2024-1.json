@@ -1,0 +1,25 @@
+{
+    "name": "Alan Alexander",
+    "age": 108,
+    "address": {
+        "street": "Beard Forest",
+        "city": "Hernandezborough",
+        "state": "Pennsylvania",
+        "zip": "80715"
+    },
+    "contact": {
+        "phone": "327.221.0256x50824",
+        "servicePhone": "800838538"
+    },
+    "birthday": "1917-09-08",
+    "ip": "65.43.92.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy section whom good official pick investment feel. Responsibility president picture keep him question card truth.",
+        "bio": "Read body produce travel. Catch main bag smile plant. Cup common as my.\nPlay image red also art college music floor. But professor wind above question Mrs about. Open up produce quite apply this."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
