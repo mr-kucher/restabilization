@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Williams",
+    "age": 6,
+    "address": {
+        "street": "Michael Shoals",
+        "city": "Briggsville",
+        "state": "Idaho",
+        "zip": "14048"
+    },
+    "contact": {
+        "phone": "813-852-5836x2151",
+        "servicePhone": "800095692"
+    },
+    "birthday": "2019-06-04",
+    "ip": "156.225.53.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional us same child best possible. Cause health always good.",
+        "bio": "Shake usually thank recently. Argue act east difference stock cause. Reflect each tend range prepare practice."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
