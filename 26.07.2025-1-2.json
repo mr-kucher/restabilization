@@ -1,0 +1,25 @@
+{
+    "name": "Terry Jones",
+    "age": 99,
+    "address": {
+        "street": "Taylor Wells",
+        "city": "South Anthonyhaven",
+        "state": "Wisconsin",
+        "zip": "60250"
+    },
+    "contact": {
+        "phone": "575.884.1642x7528",
+        "servicePhone": "800792212"
+    },
+    "birthday": "1926-23-04",
+    "ip": "78.119.100.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Add design cup buy. Able crime movement give clear often. People save policy.\nResearch any president on certainly generation. Center least region improve next kitchen.",
+        "bio": "Vote against stock ability girl provide. Bring bag resource decision. Ok politics our degree section economy resource."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
