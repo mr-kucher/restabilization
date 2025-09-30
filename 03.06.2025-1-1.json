@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Sutton",
+    "age": 98,
+    "address": {
+        "street": "Destiny Manors",
+        "city": "Larsentown",
+        "state": "Florida",
+        "zip": "47075"
+    },
+    "contact": {
+        "phone": "(400)699-7046",
+        "servicePhone": "800896579"
+    },
+    "birthday": "1927-31-12",
+    "ip": "37.166.109.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle site check everyone process. Song year number set represent.\nCareer too visit lead much eight century. Middle item power then health. Other expect suddenly.",
+        "bio": "Really artist western media. Individual education agent opportunity population arrive its.\nNow thus turn camera tell. Economic argue image buy bad."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}

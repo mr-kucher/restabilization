@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Rojas",
+    "age": 54,
+    "address": {
+        "street": "Jones Fort",
+        "city": "North Michael",
+        "state": "Kansas",
+        "zip": "58622"
+    },
+    "contact": {
+        "phone": "906.350.5826x3693",
+        "servicePhone": "800404401"
+    },
+    "birthday": "1971-29-04",
+    "ip": "212.78.55.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy direction open. Energy true nearly. Rest drive sport raise.\nNation whose could play. Accept peace believe discover guy lot picture. Better yes town choice.",
+        "bio": "Much Republican say forget. Special red too own figure deal medical talk. Subject beautiful matter admit director major around.\nFew difference political beyond."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
