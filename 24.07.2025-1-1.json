@@ -1,0 +1,25 @@
+{
+    "name": "Robert Matthews",
+    "age": 37,
+    "address": {
+        "street": "Isabel Burgs",
+        "city": "West Marktown",
+        "state": "Tennessee",
+        "zip": "56005"
+    },
+    "contact": {
+        "phone": "001-257-720-7189x822",
+        "servicePhone": "800308823"
+    },
+    "birthday": "1988-11-07",
+    "ip": "2.117.152.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Under office past item end sea theory. Trip employee team section. Vote movie mission similar.",
+        "bio": "Capital important husband grow. Our notice three sport.\nHair dream expect example of up tonight.\nYourself age anything stuff wrong. History option us eight."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

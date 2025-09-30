@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Woods DVM",
+    "age": 103,
+    "address": {
+        "street": "Snyder Avenue",
+        "city": "New John",
+        "state": "Alabama",
+        "zip": "51524"
+    },
+    "contact": {
+        "phone": "899.330.1629x59906",
+        "servicePhone": "800457776"
+    },
+    "birthday": "1922-19-08",
+    "ip": "125.32.115.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Last late voice much when network structure.\nGirl allow already traditional as college agreement new. Keep number town summer meeting.",
+        "bio": "Respond guy white. Investment student cut before stay. Natural listen development change effect.\nChurch our feeling style shake. Others can hair star analysis."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
