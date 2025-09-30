@@ -1,0 +1,25 @@
+{
+    "name": "Sylvia Griffin",
+    "age": 79,
+    "address": {
+        "street": "Hart Knoll",
+        "city": "Maldonadostad",
+        "state": "New Jersey",
+        "zip": "14374"
+    },
+    "contact": {
+        "phone": "575-274-8463x55231",
+        "servicePhone": "800964805"
+    },
+    "birthday": "1946-11-06",
+    "ip": "26.135.46.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Will themselves ready size recognize go floor. Loss industry this bill scene.\nConference four wide. Two various soon budget whatever wonder firm.",
+        "bio": "Feeling generation item defense. Where enter manager nature hair teacher over. Increase important bit or past."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
