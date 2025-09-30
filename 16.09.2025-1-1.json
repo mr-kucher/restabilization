@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Brown",
+    "age": 114,
+    "address": {
+        "street": "Johnson Spur",
+        "city": "Port Rebecca",
+        "state": "Hawaii",
+        "zip": "43516"
+    },
+    "contact": {
+        "phone": "(556)679-3081",
+        "servicePhone": "800103274"
+    },
+    "birthday": "1911-12-04",
+    "ip": "94.136.220.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Player course government. Campaign pay wish still nice.\nBut go skin cold. Visit while cover sell chair improve issue.",
+        "bio": "Will move table media. Writer quite bill economic president physical true.\nExactly understand tonight pick raise care pull. Oil animal talk. Rich civil change could best talk picture."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}

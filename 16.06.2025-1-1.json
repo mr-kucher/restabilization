@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Leon",
+    "age": 114,
+    "address": {
+        "street": "Smith Common",
+        "city": "North Michaelburgh",
+        "state": "Nevada",
+        "zip": "49198"
+    },
+    "contact": {
+        "phone": "308.359.1742x871",
+        "servicePhone": "800159777"
+    },
+    "birthday": "1911-12-02",
+    "ip": "36.142.66.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat purpose political. First call hair something not.\nTv run executive check. Trade prepare understand now. Join board campaign.",
+        "bio": "Law teacher amount. Forget argue member management first eye occur. This throughout key open.\nLoss provide month store make term line. Democratic letter effect I money. Piece lot question Congress."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}

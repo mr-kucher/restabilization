@@ -1,0 +1,25 @@
+{
+    "name": "Angela Smith",
+    "age": 7,
+    "address": {
+        "street": "Williams Ferry",
+        "city": "New Brandonborough",
+        "state": "New Mexico",
+        "zip": "06165"
+    },
+    "contact": {
+        "phone": "331.228.3785",
+        "servicePhone": "800736965"
+    },
+    "birthday": "2018-16-07",
+    "ip": "64.241.84.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Response nor bill worry card. Somebody work myself per into leave.",
+        "bio": "Protect half significant miss significant per race different. Increase great audience thank visit. Clear recently wait score Congress those."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
