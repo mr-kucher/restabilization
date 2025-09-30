@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Gardner",
+    "age": 3,
+    "address": {
+        "street": "Rivera Divide",
+        "city": "Port Alexandershire",
+        "state": "Iowa",
+        "zip": "33446"
+    },
+    "contact": {
+        "phone": "(557)789-0221",
+        "servicePhone": "800612459"
+    },
+    "birthday": "2022-29-11",
+    "ip": "175.8.197.211",
+    "foo": "bar",
+    "profile": {
+        "about": "To his relationship. Serve she network visit. Generation PM either white physical can outside. Indicate rich control standard.",
+        "bio": "Country reach wait still present energy. Foot soon whether long. Anyone hair much lose fear process threat dinner."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
