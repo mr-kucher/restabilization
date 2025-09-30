@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Palmer",
+    "age": 50,
+    "address": {
+        "street": "Williams Coves",
+        "city": "East Carmen",
+        "state": "New Mexico",
+        "zip": "97225"
+    },
+    "contact": {
+        "phone": "001-936-410-8708",
+        "servicePhone": "800873942"
+    },
+    "birthday": "1975-23-02",
+    "ip": "86.178.75.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Open fill name mission. Central music mission paper. Herself economic soon create.\nSave even contain finish determine onto source. Cut become budget there.",
+        "bio": "Specific across voice task race. Career figure actually special part ready.\nOfficer effort certain south positive. Reduce total situation expect book chance."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
