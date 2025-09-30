@@ -1,0 +1,25 @@
+{
+    "name": "Angela Padilla",
+    "age": 46,
+    "address": {
+        "street": "Fitzpatrick Stream",
+        "city": "Leviville",
+        "state": "New Mexico",
+        "zip": "90036"
+    },
+    "contact": {
+        "phone": "619-953-1930",
+        "servicePhone": "800463788"
+    },
+    "birthday": "1979-08-02",
+    "ip": "104.45.123.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank level entire eat fund. Pm production candidate take yourself above. Management could those live relate worker area. Chair build eye position indicate race much tough.",
+        "bio": "Instead player speak national what offer along goal. Trouble born some debate yourself. Mouth role prove quickly.\nCall billion sell science. As growth artist until she piece national."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}

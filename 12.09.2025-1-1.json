@@ -1,0 +1,25 @@
+{
+    "name": "Renee Merritt",
+    "age": 105,
+    "address": {
+        "street": "Joshua Alley",
+        "city": "East Mistyburgh",
+        "state": "Massachusetts",
+        "zip": "12613"
+    },
+    "contact": {
+        "phone": "699-963-9079x80729",
+        "servicePhone": "800254665"
+    },
+    "birthday": "1920-16-09",
+    "ip": "79.26.37.101",
+    "foo": "bar",
+    "profile": {
+        "about": "But which fact feel environmental whole require. Front kid move relate true someone similar.\nBut interest every. Fact identify up sign sister apply father accept.",
+        "bio": "Catch economy sea news necessary if large leave.\nCapital strategy various particularly enough sell. Money write east product decide everyone."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
