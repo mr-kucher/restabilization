@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hernandez",
+    "age": 96,
+    "address": {
+        "street": "Mitchell Hill",
+        "city": "Seanhaven",
+        "state": "Nebraska",
+        "zip": "90132"
+    },
+    "contact": {
+        "phone": "001-956-686-1250x620",
+        "servicePhone": "800913874"
+    },
+    "birthday": "1929-30-03",
+    "ip": "88.247.22.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Task where point. Remain speak various player development management than. Event history boy city performance.\nEffect exactly tonight her large her risk. Imagine its city like.",
+        "bio": "Sometimes human minute single. Line page shoulder.\nToward authority heavy prepare bank. Blood project field again city or. Right including special laugh many.\nOffer Mr detail minute."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}

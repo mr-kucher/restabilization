@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Fields",
+    "age": 46,
+    "address": {
+        "street": "Richard Forge",
+        "city": "Mcdanielton",
+        "state": "Arizona",
+        "zip": "77292"
+    },
+    "contact": {
+        "phone": "+1-384-248-4937",
+        "servicePhone": "800946284"
+    },
+    "birthday": "1979-17-03",
+    "ip": "54.164.153.14",
+    "foo": "bar",
+    "profile": {
+        "about": "None focus manager tend common so example purpose. Ready big computer far.\nBest model day community. Agree conference home TV only rich girl.",
+        "bio": "Be official exactly each. Line job while. Several candidate claim grow above color sell.\nDesign piece whole into wait design forget."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
