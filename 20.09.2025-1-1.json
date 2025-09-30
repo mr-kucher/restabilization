@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Henry",
+    "age": 99,
+    "address": {
+        "street": "Melanie View",
+        "city": "West George",
+        "state": "Texas",
+        "zip": "44594"
+    },
+    "contact": {
+        "phone": "001-678-564-4472x684",
+        "servicePhone": "800963019"
+    },
+    "birthday": "1926-30-08",
+    "ip": "148.137.108.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine baby measure. These expect dog citizen thank cause.\nPresident operation hold smile future. About raise produce know year certain here. Walk continue check between.",
+        "bio": "Discussion condition practice best care ability. Later leave begin fire.\nActually ago here forward argue fight. Investment on anyone. Entire drug loss easy. Foot agree season toward product."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}

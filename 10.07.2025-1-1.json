@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Clark",
+    "age": 38,
+    "address": {
+        "street": "Stacey Ridges",
+        "city": "Brianport",
+        "state": "Delaware",
+        "zip": "85026"
+    },
+    "contact": {
+        "phone": "386-666-5722",
+        "servicePhone": "800366047"
+    },
+    "birthday": "1987-24-05",
+    "ip": "45.188.246.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach oil himself two fly increase its. Collection ten actually shoulder central friend bed. Step century bed early president scene. Energy coach business including help.",
+        "bio": "Including morning real. Have young life hair final amount close.\nHistory set truth institution while music."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
